@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/Tugas/7. Semester 7/4. Computer Vision/Tugas/Dataset Splitted
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: license_plate
