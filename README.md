@@ -25,6 +25,11 @@ A web-based license plate detector & reader using YOLO and Tesseract OCR.
 
 Access app in `http://localhost/computer-vision-lp-detector`.
 
-Choose from 2 OCR models to use: 
+## Choose from 2 OCR models to use: 
 - Tesseract OCR
 - YOLOv8s
+
+## Team Members: 
+- [Vincent Marvelino Pranoto](https://github.com/vincentmarvelino)
+- [Leonardo Sanjaya](https://github.com/ShiftorTheOrca)
+- [Steven Gunawan](https://github.com/veeennn)
