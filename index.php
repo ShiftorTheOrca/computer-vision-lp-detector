@@ -227,7 +227,7 @@ if (isset($_POST['radioSelectOCR'])){
 		<ul>
 			<li>160423028 - Vincent Marvelino Pranoto</li>
 			<li>160423030 - Leonardo Sanjaya</li>
-			<li>160423067 - 67676767</li>
+			<li>160423085 - Steven Gunawan</li>
 		</ul>
 	</footer>
 

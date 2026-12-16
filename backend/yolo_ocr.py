@@ -110,9 +110,10 @@ if len(sys.argv) > 1:
   # =================================    End YOLO OCR    =================================
   
   # Array detected_license_plates berisi [img, det_conf, plate_text, avg_confidence]
+  result = []
   if (len(detected_license_plates) > 0):
     # Menampilkan hasil pembacaan nomor polisi pada citra
-    result = []
+
     for i, lp_data in enumerate(detected_license_plates):
       img, det_conf, plate_number, _ = lp_data
       result.append({"teks": plate_number or "Tidak terbaca",
